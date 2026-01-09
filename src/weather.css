@@ -1,0 +1,147 @@
+/* =====================
+   WEATHER CARD
+===================== */
+
+.weather-card {
+  position: relative; 
+  z-index: 2;        
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  padding: 22px;
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.6s ease;
+}
+
+/* =====================
+   SEARCH BOX
+===================== */
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.search-box input {
+  width: 100%;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  background: rgba(0, 0, 0, 0.35);
+  color: white;
+}
+
+
+.search-box input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.search-box button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: #040909;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-box button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(11, 156, 137, 0.849);
+}
+
+/* =====================
+   INPUT CLEAR BUTTON
+===================== */
+
+.input-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 10px 38px 10px 14px; /* right space for ✕ */
+}
+
+.clear-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.clear-btn:hover {
+  color: white;
+  transform: translateY(-50%) scale(1.1);
+}
+
+
+
+/* =====================
+   GPS BUTTON
+===================== */
+
+.gps-btn {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.gps-btn:hover {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* =====================
+   LOADING & ERROR
+===================== */
+
+.error {
+  color: #ffb4b4;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.loading {
+  text-align: center;
+  opacity: 0.85;
+}
+
+/* =====================
+   WEATHER RESULT
+===================== */
+
+.result {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.result h2 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.result p {
+  font-size: 1rem;
+  margin: 6px 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  opacity: 0.95;
+}

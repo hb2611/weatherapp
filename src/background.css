@@ -1,0 +1,52 @@
+/* =====================
+   DYNAMIC BACKGROUNDS
+===================== */
+
+.app-container {
+  min-height: 100vh;
+  width: 100vw;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 1s ease;
+}
+
+
+
+/* Default */
+.default-bg {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+/* Sunny */
+.sunny-bg {
+  background: linear-gradient(135deg, #fbc531, #fa8231);
+}
+
+/* Windy */
+.windy-bg {
+  background: linear-gradient(135deg, #74b9ff, #81ecec);
+}
+
+/* Winter */
+.winter-bg {
+  background: linear-gradient(135deg, #dfe6e9, #b2bec3);
+  color: #2d3436;
+}
+
+/* Cloudy */
+.cloud-bg {
+  background: linear-gradient(135deg, #636e72, #b2bec3);
+}
+
+/* Rain */
+.rain-bg {
+  background: linear-gradient(135deg, #2f3640, #718093);
+}
+
+/* Storm */
+.storm-bg {
+  background: linear-gradient(135deg, #232526, #414345);
+}
